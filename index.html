@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MICHAEL FERANMI DIGITAL MARKET | Buy. Sell. Grow.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff}
+header{background:#fff;color:#000;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-weight:900;font-size:20px} .logo span{color:#1e40ff}
+nav a{margin:0 10px;color:#000;text-decoration:none;font-weight:700;font-size:14px}
+.btn{background:#1e40ff;color:#fff;padding:12px 22px;border-radius:30px;border:none;font-weight:800;cursor:pointer}
+.btn2{background:#fff;color:#000;border:2px solid #000;padding:12px 22px;border-radius:30px;font-weight:800;cursor:pointer}
+.hero{background:linear-gradient(135deg,#000,#1e40ff,#000);padding:60px 20px;text-align:center}
+.hero h1{font-size:38px;line-height:1.1} .hero p{margin:15px auto;max-width:600px;color:#ddd}
+.section{padding:40px 20px;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.card{background:#111;border:1px solid #222;border-radius:15px;padding:20px}
+.card h3{margin-bottom:8px} .price{color:#4ade80;font-size:22px;font-weight:900}
+.badge{background:#1e40ff;padding:4px 10px;border-radius:20px;font-size:12px}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
+.page{display:none} .page.active{display:block}
+.filter{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+footer{background:#fff;color:#000;padding:30px;text-align:center;margin-top:30px}
+.testi{background:#0a0a0a;border-left:4px solid #1e40ff;padding:15px;margin:10px 0;border-radius:10px}
+</style></head>
+<body>
+<header><div class="logo">MICHAEL FERANMI <span>DIGITAL MARKET</span></div><nav><a href="#" onclick="show('home')">Home</a><a href="#" onclick="show('market')">Marketplace</a><a href="#" onclick="show('sell')">Sell</a><a href="#" onclick="show('about')">About</a><a href="#" onclick="show('login')">Login</a></nav><button class="btn" onclick="show('market')">Buy Accounts</button></header>
+
+<div id="home" class="page active">
+<div class="hero"><p style="letter-spacing:3px">BUY. SELL. GROW. YOUR DIGITAL PRESENCE.</p><h1>Your Next Digital<br>Opportunity Starts Here.</h1><p>International marketplace for premium social media accounts, established pages, growth & digital marketing services. Trusted. Secure. Verified.</p><br><button class="btn" onclick="show('market')">Buy Accounts →</button> <button class="btn2" onclick="show('sell')">Sell Your Account</button><p style="margin-top:20px">⭐ 4.9/5 | 12,400+ Happy Customers | 180+ Countries</p></div>
+<div class="section"><h2>Popular Categories</h2><div class="grid" id="cats"></div>
+<h2 style="margin-top:30px">Featured Listings</h2><div class="grid" id="listings"></div>
+<h2 style="margin-top:30px">What Customers Say</h2><div class="testi"><b>Amara O. - Lagos, Nigeria</b><br>"I bought an Instagram fashion page, transfer was smooth and support was on WhatsApp all through. Very trusted."</div><div class="testi"><b>James K. - USA</b><br>"Best marketplace I have used. Verified seller, real followers, fast delivery."</div><div class="testi"><b>Fatima A. - UK</b><br>"Sold my TikTok account in 2 days. Payment came fast. Highly recommended."</div>
+<h2 style="margin-top:30px">FAQ</h2><p><b>Is it safe?</b> Yes, we verify sellers and hold payment until transfer is confirmed.<br><b>How fast is delivery?</b> 1-24 hours after payment.<br><b>Do you refund?</b> Yes, full refund if account is not as described.</p></div>
+</div>
+
+<div id="market" class="page"><div class="section"><h2>Marketplace - Buy Social Media Accounts</h2>
+<div class="filter"><select id="fPlat" onchange="render()"><option value="">All Platforms</option><option>Instagram</option><option>TikTok</option><option>Facebook</option><option>YouTube</option><option>X (Twitter)</option></select><select id="fPrice" onchange="render()"><option value="">All Prices</option><option value="100">Under $100</option><option value="500">Under $500</option><option value="1000">Under $1000</option></select><input placeholder="Search niche e.g. fashion, crypto, football" id="fSearch" oninput="render()"></div>
+<div class="grid" id="listings2"></div>
+<h3>Payment Options</h3><p>💳 Card (Visa/Mastercard) | 🏦 Bank Transfer (Nigeria & International) | PayPal (International) - Secure checkout, buyer protection.</p>
+<h3>Order Tracking</h3><input id="trackId" placeholder="Enter Order ID e.g MF-1234"><button class="btn" onclick="alert('Order '+document.getElementById('trackId').value+' : In Progress - Seller is preparing transfer. Support on WhatsApp.')">Track Order</button>
+</div></div>
+
+<div id="sell" class="page"><div class="section"><h2>Sell Your Account</h2><p>Submit for review. Our team will verify ownership and approve in 24h.</p><input placeholder="Your Name"><input placeholder="WhatsApp / Email"><select><option>Instagram</option><option>TikTok</option><option>Facebook Page</option><option>YouTube</option><option>X (Twitter)</option></select><input placeholder="Username / @handle"><input placeholder="Followers e.g 50000" type="number"><input placeholder="Your Price in $ e.g 250" type="number"><textarea placeholder="Niche, engagement, why are you selling?"></textarea><button class="btn" onclick="alert('Submitted! Our team will review and contact you on WhatsApp in 24 hours. Listing ID: MF-'+Math.floor(Math.random()*9000+1000))">Submit For Review</button></div></div>
+
+<div id="about" class="page"><div class="section"><h2>About Us</h2><p>MICHAEL FERANMI DIGITAL MARKET is an international digital marketplace founded by Michael Feranmi. We connect verified sellers with buyers worldwide who want to grow faster with established digital assets and marketing services. We focus on transparency, verification and secure escrow payment.</p><h3 style="margin-top:20px">Our Mission</h3><p>To make digital growth accessible to everyone, everywhere.</p><h3>Terms & Privacy</h3><p>We only facilitate transfers permitted by platforms. All sales are final after transfer confirmation except if listing is misrepresented. We protect your data and never share your password.</p></div></div>
+
+<div id="login" class="page"><div class="section"><h2>Login / Register</h2><input placeholder="Full Name (for Register)"><input placeholder="Email"><input placeholder="Password" type="password"><button class="btn" onclick="show('dash');alert('Welcome to Michael Feranmi Digital Market!')">Login / Create Account</button><p style="margin-top:10px">Buyer? Seller? Admin? One account gives you all dashboards.</p></div></div>
+
+<div id="dash" class="page"><div class="section"><h2>Dashboard - Welcome, Michael Feranmi (Admin)</h2><div class="grid"><div class="card"><h3>Total Revenue</h3><p class="price">$48,920</p></div><div class="card"><h3>Total Orders</h3><p class="price">1,284</p></div><div class="card"><h3>Active Listings</h3><p class="price">342</p></div><div class="card"><h3>Pending Approval</h3><p class="price">18</p></div></div><h3 style="margin-top:20px">Admin Controls</h3><button class="btn" onclick="alert('Listing Approved')">Approve Listing</button> <button class="btn2" onclick="alert('Listing Rejected')">Reject Listing</button> <button class="btn" onclick="alert('User Managed')">Manage Users</button><p style="margin-top:15px"><b>Recent Orders:</b><br>MF-1234 - Instagram 120k - $850 - Completed<br>MF-1235 - TikTok 80k - $420 - In Progress<br>MF-1236 - YouTube 25k Subs - $1,200 - Pending</p><h3>Customer Support</h3><p>WhatsApp: +234 800 000 0000 | Email: support@michaelferanmi.com | Help Centre: Available 24/7</p></div></div>
+
+<footer><h3>MICHAEL FERANMI DIGITAL MARKET</h3><p>Buy. Sell. Grow. Your Digital Presence.</p><p>WhatsApp Support | support@michaelferanmi.com | Lagos, Nigeria - Serving 180+ Countries</p><p>© 2026 Michael Feranmi Digital Market. All Rights Reserved. | Terms | Privacy | FAQ</p></footer>
+<script>
+const data=[
+{plat:'Instagram',name:'@LagosFashionHub',followers:125000,eng:'6.8%',price:850,niche:'fashion',verified:'Verified ✅'},
+{plat:'TikTok',name:'@CryptoKings',followers:89000,eng:'9.2%',price:420,niche:'crypto',verified:'Verified ✅'},
+{plat:'Facebook',name:'Football Daily Page',followers:210000,eng:'4.5%',price:1100,niche:'football',verified:'Verified ✅'},
+{plat:'YouTube',name:'Tech Explained',followers:25400,eng:'7.1%',price:1200,niche:'tech',verified:'Verified ✅'},
+{plat:'X (Twitter)',name:'@NaijaTrends',followers:67000,eng:'5.4%',price:380,niche:'trends',verified:'Verified ✅'},
+{plat:'Instagram',name:'@AfroBeatsVibes',followers:45000,eng:'8.1%',price:310,niche:'music',verified:'Verified ✅'},
+];
+function card(d){return `<div class="card"><span class="badge">${d.plat}</span><h3 style="margin-top:10px">${d.name}</h3><p>👥 ${d.followers.toLocaleString()} Followers<br>📊 Engagement: ${d.eng}<br>🏷️ Niche: ${d.niche}<br>✅ ${d.verified}</p><p class="price">$${d.price}</p><button class="btn" onclick="alert('Added to cart: ${d.name} - Proceed to secure checkout. Payment: Card / Bank Transfer')">Buy Now</button> <button class="btn2" onclick="alert('Saved to favourites ❤️')">♡ Save</button></div>`}
+function render(){let f=document.getElementById('fPlat').value;let p=document.getElementById('fPrice').value;let s=document.getElementById('fSearch').value.toLowerCase();let list=data.filter(d=>(!f||d.plat==f)&&(!p||d.price<=p)&&(!s||d.niche.includes(s)||d.name.toLowerCase().includes(s)));document.getElementById('listings2').innerHTML=list.map(card).join('')||'No results';}
+document.getElementById('listings').innerHTML=data.slice(0,3).map(card).join('');
+document.getElementById('listings2').innerHTML=data.map(card).join('');
+document.getElementById('cats').innerHTML=['Instagram Accounts','TikTok Accounts','Facebook Pages','YouTube Channels','X (Twitter)','Growth Services','Marketing Services'].map(c=>`<div class="card"><h3>${c}</h3><p>Explore premium verified listings</p><button class="btn" onclick="show('market')">View →</button></div>`).join('');
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+</script></body></html>
